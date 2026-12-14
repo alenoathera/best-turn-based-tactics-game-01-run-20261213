@@ -1,0 +1,6 @@
+{
+  "01-cover-battle.png": "?shot=cover&seed=42",
+  "02-damage-forecast.png": "?shot=forecast&seed=42",
+  "03-terrain-ability.png": "?shot=ability&seed=42",
+  "04-victory-stats.png": "?shot=victory&seed=42"
+}
